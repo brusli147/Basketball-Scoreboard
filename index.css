@@ -1,6 +1,15 @@
+:root{
+    --main-background-color: #1B244A;
+    --text-color:#EEEEEE;
+    --second-background-color:#080001;
+    --numbers-color: #F94F6D;
+    --button-color: #9AABD8;
+}
+
 body {
     margin: 0;
-    background-color: #1B244A;
+    background-color: var(--main-background-color);
+
 }
 
 .container {
@@ -8,7 +17,7 @@ body {
     justify-content: space-around;
     width: 250px;
     margin: 10px auto 0 auto;
-    color: #EEEEEE;
+    color: var(--text-color);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
@@ -18,33 +27,33 @@ h3{
 
 #score-home{
     text-align: center;
-    background-color: #080001;
+    background-color: var(--second-background-color);
     font-family: 'Cursed Timer ULiL', sans-serif;
     font-size: 50px;
     padding-top: 10px;
     width: 80px;
-    color: #F94F6D; 
+    color: var(--numbers-color); 
     
 }
 
 #score-guest{
     text-align: center;
-    background-color: #080001;
+    background-color: var(--second-background-color);
     font-family: 'Cursed Timer ULiL', sans-serif;
     font-size: 50px;
     padding-top: 10px;
     width: 80px;
-    color: #F94F6D;
+    color: var(--numbers-color);
 }
 
 button{
     font-family: 'Cursed Timer ULiL', sans-serif;
     font-size: 10px;
     margin-top: 10px;
-    color: #9AABD8;
-    background-color: #1B244A;
+    color: var(--button-color);
+    background-color: var(--main-background-color);
     padding: 4px 4px;
-    border: solid 1px #9AABD8;
+    border: solid 1px var(--button-color);
     border-radius: 3px;
 }
 
