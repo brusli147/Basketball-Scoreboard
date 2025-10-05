@@ -11,6 +11,6 @@ This is a solution to the Scrimba challenge that helps you improve your coding s
 
 - Semantic HTML5 markup
 - CSS custom properties
-- JavaScrip
+- JavaScript
 
 
